@@ -1,0 +1,44 @@
+{
+  "name": "coolify-sdk",
+  "version": "0.1.0",
+  "description": "Fully typed TypeScript SDK for the Coolify API — auto-generated from the official OpenAPI spec",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "generate": "npx swagger-typescript-api generate -p https://raw.githubusercontent.com/coollabsio/coolify/v4.x/openapi.yaml -o ./src --name coolify.ts --axios --modular --extract-request-params --extract-request-body --extract-response-body --extract-response-error --extract-enums --sort-types"
+  },
+  "keywords": [
+    "coolify",
+    "api",
+    "sdk",
+    "typescript",
+    "self-hosted",
+    "paas",
+    "docker",
+    "deployment"
+  ],
+  "author": "kira-autonoma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kgatilin/coolify-typescript-sdk"
+  },
+  "homepage": "https://github.com/kgatilin/coolify-typescript-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/kgatilin/coolify-typescript-sdk/issues"
+  },
+  "peerDependencies": {
+    "axios": ">=1.0.0"
+  },
+  "devDependencies": {
+    "axios": "^1.7.0",
+    "typescript": "^5.5.0"
+  }
+}
